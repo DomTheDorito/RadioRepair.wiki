@@ -5,7 +5,9 @@
 # Icom
 * HTs
 * Mobiles
+   * [FT-857](FT-857)
 * Base
+
 # Yaesu
 * HTs
 * Mobiles
@@ -13,5 +15,6 @@
 
 # Kenwood
 * HTs
+   * [TH-79](TH-79)
 * Mobiles
 * Base
